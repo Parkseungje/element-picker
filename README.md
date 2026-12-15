@@ -10,6 +10,20 @@ Pick2Code is a Chrome extension for developers whose AI coding agent runs the de
 
 ![Two elements picked on a live orders page, each with a number badge](store/images/en-1-pick.png)
 
+## Set your code folder first
+
+Do this once. Right-click the extension icon, choose **Options**, and fill in **Repo root path** with the folder that holds your code. It saves as you type.
+
+Every copy starts with this path, so your AI knows where to look for the file and edit it. If your frontend and backend are separate repos, use the parent folder that holds both:
+
+```text
+~/code/fernhill        ← set this one
+├── fernhill-web       frontend
+└── fernhill-api       backend
+```
+
+Pick2Code only copies the path as text. It does not open the folder. If you leave it empty, the copy says "current folder", and your AI searches wherever you have it open.
+
 ## How it works
 
 1. Press `Alt+Shift+E` or click the extension icon on any web page.
@@ -54,7 +68,7 @@ Pick2Code is not on the Chrome Web Store yet. To load it yourself (Chrome 120 or
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Click **Load unpacked** and choose the `extension` folder.
 
-There is no build step. In the extension's options you can set your repo path, the language (11 available, English by default) and personal data masking.
+There is no build step. Next, [set your code folder](#set-your-code-folder-first). The options also have the language (11 available, English by default) and personal data masking.
 
 ## Privacy
 
@@ -62,6 +76,8 @@ There is no build step. In the extension's options you can set your repo path, t
 - It reads your site and never edits it. Your AI changes the code in your repo, and you deploy as usual.
 - Phone numbers, emails, ID and card numbers, long numbers and form values are masked before copying. **Names and addresses are not detected**, so check the preview before you copy.
 - It runs only in the tab where you turn it on. Permissions: `activeTab`, `scripting`, `storage`, `clipboardWrite`.
+
+Read the full [privacy policy](PRIVACY.md).
 
 ## Does the AI find the right file?
 
@@ -88,6 +104,20 @@ Found a problem? [Open an issue](https://github.com/Parkseungje/element-picker/i
 Pick2Code는 로컬 서버를 띄워 놓고 개발하지 않는 AI 개발자를 위한 크롬 확장입니다. 브랜치, 개발 서버, 목 데이터는 AI 코딩 에이전트가 직접 띄웁니다. 그래서 개발자가 보는 화면은 실제 데이터가 흐르는 운영 화면입니다. 거기서 고칠 곳을 클릭해 복사하고, 쓰는 AI 코딩 도구에 붙여넣으세요.
 
 ![운영 중인 주문 화면에서 요소 두 개를 골라 번호표가 붙은 모습](store/images/ko-1-pick.png)
+
+## 먼저 코드 폴더를 설정하세요
+
+처음 한 번만 하면 됩니다. 확장 아이콘을 오른쪽 클릭해 **옵션**을 열고, **레포 루트 경로**에 코드가 있는 폴더를 적습니다. 적는 대로 저장됩니다.
+
+이 경로가 복사되는 글의 첫머리에 들어가서, AI가 어디서 파일을 찾아 고쳐야 하는지 알게 됩니다. 프론트엔드와 백엔드 레포가 따로 있으면 둘이 함께 든 상위 폴더를 적으세요.
+
+```text
+~/code/fernhill        ← 이 폴더를 적습니다
+├── fernhill-web       프론트엔드
+└── fernhill-api       백엔드
+```
+
+Pick2Code는 경로를 글로 복사할 뿐 폴더를 열어 보지 않습니다. 비워 두면 "현재 폴더"라고 적히고, AI는 지금 열려 있는 폴더에서 찾습니다.
 
 ## 쓰는 법
 
@@ -133,7 +163,7 @@ AI는 이 단서로 레포를 검색합니다. 소스맵이나 React 개발 모�
 2. `chrome://extensions`를 열고 **개발자 모드**를 켭니다.
 3. **압축해제된 확장 프로그램을 로드합니다**를 누르고 `extension` 폴더를 고릅니다.
 
-빌드 과정은 없습니다. 확장 옵션에서 레포 경로, 언어(11개, 기본은 영어), 개인정보 가리기를 정할 수 있습니다.
+빌드 과정은 없습니다. 이어서 [코드 폴더를 설정하세요](#먼저-코드-폴더를-설정하세요). 옵션에서 언어(11개, 기본은 영어)와 개인정보 가리기도 정할 수 있습니다.
 
 ## 개인정보
 
@@ -141,6 +171,8 @@ AI는 이 단서로 레포를 검색합니다. 소스맵이나 React 개발 모�
 - 사이트는 읽기만 하고 고치지 않습니다. AI는 레포의 코드를 고치고, 배포는 평소처럼 하면 됩니다.
 - 전화번호, 이메일, 신분증·카드 번호, 긴 숫자, 입력값은 복사 전에 가립니다. **이름과 주소는 찾아내지 못하므로** 미리보기에서 확인하세요.
 - 선택 모드를 켠 탭에서만 동작합니다. 권한은 `activeTab`, `scripting`, `storage`, `clipboardWrite`입니다.
+
+자세한 내용은 [개인정보처리방침](PRIVACY.md#개인정보처리방침)에 있습니다.
 
 ## AI가 파일을 잘 찾나요?
 

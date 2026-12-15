@@ -26,7 +26,7 @@ Describing "the button on the right of the second card" often gets the wrong ele
 
 How to use
 
-1. Set your repo root once in settings. A parent folder that holds several repos is fine.
+1. In settings, enter the folder that holds your code. You do this once. The path goes into every copy, so your AI knows where to find the file and edit it. If frontend and backend are separate repos, enter the parent folder that holds both.
 2. Turn on pick mode with the shortcut (default Alt+Shift+E) or the toolbar icon.
 3. Click an element. Shift+click to add more; each gets a number badge (1, 2, 3). Press ↑ to select the outer element and ↓ to go back to an inner one.
 4. Press Ctrl+C (⌘C on Mac) to preview exactly what will be copied, then press it again to copy.
@@ -95,4 +95,5 @@ Copies the URL and HTML of page elements the user selects, so an AI coding tool 
 **Remote code:** No
 
 **Data collected:** Website content (elements the user selects). Not sent off the device; written to the clipboard only.
-[NEED: re-check form field names at submission time. Privacy policy URL required]
+**Privacy policy URL:** https://github.com/Parkseungje/element-picker/blob/main/PRIVACY.md
+[NEED: re-check form field names at submission time]
