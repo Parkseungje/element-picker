@@ -4,7 +4,7 @@ English | [한국어](#개인정보처리방침)
 
 Effective date: December 15, 2026
 
-Pick2Code is a Chrome extension that copies information about page elements you pick, so you can paste it into your AI coding tool. Everything it does happens in your browser. The developer receives no data from it.
+Pick2Code is a Chrome extension that copies information about page elements you pick, so you can paste it into your AI coding tool. It reads, masks and copies inside your browser, and does not send what you pick to the developer or anyone else.
 
 ## What it reads
 
@@ -29,7 +29,14 @@ Three settings, kept in your browser's local extension storage: language, repo p
 
 ## What it shares
 
-Nothing. Pick2Code has no server, and sends no data to the developer or anyone else. It has no analytics, ads or tracking.
+Pick2Code does not share what it reads or stores. It has no server, analytics, ads or tracking.
+
+Two pages outside the extension can open in a new tab. Pick2Code adds no data about you to either address.
+
+- **Send feedback**, in settings, opens GitHub when you click it. What you post there is public.
+- **Removing Pick2Code** opens a short survey on Google Forms. Answering is optional and needs no sign-in. The developer reads the answers to improve Pick2Code. You can close the page without answering.
+
+GitHub and Google handle your visit to their pages under their own privacy policies.
 
 After copying, the text is in your clipboard. Other apps may read your clipboard, and your system may sync it between devices. When you paste the text into an AI tool, that tool's privacy policy applies.
 
@@ -44,7 +51,7 @@ After copying, the text is in your clipboard. Other apps may read your clipboard
 
 ## Limited Use
 
-Pick2Code's use of user data complies with the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/policies), including the Limited Use requirements. User data is used only to copy the elements you pick. It is not sold, transferred to third parties, or used for advertising or credit decisions, and the developer cannot read it.
+Pick2Code's use of user data complies with the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/policies), including the Limited Use requirements. User data is used only to copy the elements you pick. It is not sold, transferred to third parties, or used for advertising or credit decisions, and the developer cannot read what you pick.
 
 ## Changes
 
@@ -62,7 +69,7 @@ Ask a question by [opening an issue](https://github.com/Parkseungje/element-pick
 
 시행일: 2026년 12월 15일
 
-Pick2Code는 사용자가 고른 화면 요소의 정보를 복사해 AI 코딩 도구에 붙여넣을 수 있게 하는 크롬 확장입니다. 모든 처리는 브라우저 안에서 이루어지고, 개발자는 어떤 데이터도 받지 않습니다.
+Pick2Code는 사용자가 고른 화면 요소의 정보를 복사해 AI 코딩 도구에 붙여넣을 수 있게 하는 크롬 확장입니다. 읽기, 가리기, 복사는 브라우저 안에서 이루어지고, 고른 내용은 개발자를 포함해 누구에게도 보내지 않습니다.
 
 ## 읽는 정보
 
@@ -87,7 +94,14 @@ Pick2Code는 사용자가 그 탭에서 아이콘을 누르거나 단축키를 �
 
 ## 제공하는 정보
 
-없습니다. Pick2Code에는 서버가 없고, 개발자를 포함해 누구에게도 데이터를 보내지 않습니다. 분석 도구, 광고, 추적 기능도 없습니다.
+Pick2Code는 읽거나 저장한 정보를 누구에게도 제공하지 않습니다. 서버, 분석 도구, 광고, 추적 기능도 없습니다.
+
+확장 밖의 페이지가 새 탭으로 열리는 경우가 두 가지 있습니다. 두 주소 모두 사용자에 관한 정보를 붙이지 않습니다.
+
+- 설정의 **의견 보내기**를 누르면 GitHub가 열립니다. 거기에 쓴 글은 공개됩니다.
+- **Pick2Code를 삭제하면** Google Forms의 짧은 설문이 열립니다. 답변은 선택이고 로그인이 필요 없습니다. 개발자는 답변을 읽고 Pick2Code를 고치는 데 씁니다. 답하지 않고 닫아도 됩니다.
+
+GitHub와 Google 페이지를 방문하면 각 회사의 개인정보처리방침이 적용됩니다.
 
 복사한 뒤에는 글이 클립보드에 있습니다. 다른 앱이 클립보드를 읽거나, 운영체제가 기기 사이에 클립보드를 동기화할 수 있습니다. AI 도구에 붙여넣으면 그 도구의 개인정보처리방침이 적용됩니다.
 
@@ -102,7 +116,7 @@ Pick2Code는 사용자가 그 탭에서 아이콘을 누르거나 단축키를 �
 
 ## 제한적 사용
 
-Pick2Code의 사용자 데이터 사용은 제한적 사용(Limited Use) 요건을 포함한 [Chrome 웹스토어 사용자 데이터 정책](https://developer.chrome.com/docs/webstore/program-policies/policies)을 따릅니다. 사용자 데이터는 고른 요소를 복사하는 데만 씁니다. 팔거나 제3자에게 넘기지 않고, 광고나 신용 평가에 쓰지 않으며, 개발자가 읽을 수도 없습니다.
+Pick2Code의 사용자 데이터 사용은 제한적 사용(Limited Use) 요건을 포함한 [Chrome 웹스토어 사용자 데이터 정책](https://developer.chrome.com/docs/webstore/program-policies/policies)을 따릅니다. 사용자 데이터는 고른 요소를 복사하는 데만 씁니다. 팔거나 제3자에게 넘기지 않고, 광고나 신용 평가에 쓰지 않으며, 개발자는 고른 내용을 읽을 수 없습니다.
 
 ## 변경
 
