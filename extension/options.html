@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <meta name="color-scheme" content="light dark">
+    <title>Pick2Code</title>
+    <link rel="icon" href="icons/icon.svg">
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <header>
+      <img src="icons/icon.svg" alt="" width="36" height="36">
+      <span class="brand">Pick2Code</span>
+      <p id="status" role="status"></p>
+    </header>
+
+    <main>
+      <form id="form">
+        <h1 data-text="optionsTitle"></h1>
+
+        <div class="field">
+          <label for="language" data-text="languageLabel"></label>
+          <select id="language" aria-describedby="languageHelp"></select>
+          <p id="languageHelp" class="help" data-text="languageHelp"></p>
+        </div>
+
+        <div class="field">
+          <label for="repoPath" data-text="repoPathLabel"></label>
+          <input id="repoPath" type="text" placeholder="~/projects" spellcheck="false" autocomplete="off" aria-describedby="repoPathHelp">
+          <p id="repoPathHelp" class="help" data-text="repoPathHelp"></p>
+        </div>
+
+        <div class="field split">
+          <div>
+            <label for="maskPersonalData" data-text="maskLabel"></label>
+            <p id="maskHelp" class="help" data-text="maskHelp"></p>
+          </div>
+          <input id="maskPersonalData" type="checkbox" role="switch" aria-describedby="maskHelp">
+        </div>
+
+        <div class="field">
+          <div class="label" data-text="shortcutLabel"></div>
+          <div class="shortcut">
+            <span id="shortcut"></span>
+            <button id="changeShortcut" type="button" data-text="shortcutChange"></button>
+          </div>
+          <p class="help" data-text="shortcutHelp"></p>
+        </div>
+      </form>
+
+      <section class="demo" aria-labelledby="demoTitle">
+        <h2 id="demoTitle" data-text="demoTitle"></h2>
+        <p class="help" data-text="demoHelp"></p>
+        <div id="page" class="page">
+          <h3 data-text="demoHeading"></h3>
+          <div class="pick" data-number="1"><p class="contact">Alex Kim, alex@example.com, 415-555-0123</p></div>
+          <div class="pick" data-number="2" inert><button type="button" class="btn btn-primary"></button></div>
+        </div>
+        <div id="output" class="output"></div>
+      </section>
+    </main>
+
+    <script src="settings.js"></script>
+    <script src="copy-text.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>
