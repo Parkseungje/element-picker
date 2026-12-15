@@ -6,9 +6,20 @@
 
 English | [한국어](#한국어)
 
-Pick2Code is a Chrome extension for developers whose AI coding agent runs the dev server. The agent has its own branch, server and mock data, so the screen you look at is production, with real data in it. Click what should change there, copy, and paste it into your AI coding tool.
+Pick2Code is a Chrome extension for maintaining web apps that are already live. A long customer name breaks a table, a label is wrong, a button is too small to tap. You notice it on production, where the real data is. Click it there, copy, and paste it into your AI coding tool, which searches your repo for the code.
+
+You don't need a local server just to show your AI one button. Your agent can run its own branch, dev server and mock data while you stay on the live page.
 
 ![Two elements picked on a live orders page, each with a number badge](store/images/en-1-pick.png)
+
+## When it helps most
+
+- **A problem shows up only with real data.** Pick the broken element where you found it, without recreating the same state locally.
+- **You don't know which file it is.** Someone else built the screen, or you haven't touched it for months.
+- **Small fixes pile up.** Pick several elements and send them in one request: "Cut #1 to one line, fix the wording of #2."
+- **Someone asks for a change.** Open the page they mean, click the element, and hand it to your AI.
+
+It helps less when you build a new screen from scratch, because there is nothing to click yet.
 
 ## Set your code folder first
 
@@ -103,9 +114,20 @@ Found a problem? [Open an issue](https://github.com/Parkseungje/element-picker/i
 
 [English](#pick2code) | 한국어
 
-Pick2Code는 로컬 서버를 띄워 놓고 개발하지 않는 AI 개발자를 위한 크롬 확장입니다. 브랜치, 개발 서버, 목 데이터는 AI 코딩 에이전트가 직접 띄웁니다. 그래서 개발자가 보는 화면은 실제 데이터가 흐르는 운영 화면입니다. 거기서 고칠 곳을 클릭해 복사하고, 쓰는 AI 코딩 도구에 붙여넣으세요.
+Pick2Code는 이미 운영 중인 웹 서비스를 유지보수할 때 쓰는 크롬 확장입니다. 긴 고객 이름에 표가 깨지고, 문구가 틀렸고, 버튼이 작아 누르기 어렵습니다. 이런 문제는 실제 데이터가 있는 운영 화면에서 눈에 띕니다. 그 자리에서 클릭해 복사하고, 쓰는 AI 코딩 도구에 붙여넣으세요. AI가 레포에서 코드를 찾습니다.
+
+버튼 하나를 보여 주려고 로컬 서버를 띄우지 않아도 됩니다. 브랜치, 개발 서버, 목 데이터는 AI 코딩 에이전트에 맡기고 운영 화면을 보면 됩니다.
 
 ![운영 중인 주문 화면에서 요소 두 개를 골라 번호표가 붙은 모습](store/images/ko-1-pick.png)
+
+## 이럴 때 가장 쓸모 있습니다
+
+- **실제 데이터에서만 보이는 문제를 찾았을 때.** 로컬에서 같은 상태를 다시 만들지 않고, 발견한 자리에서 고릅니다.
+- **어느 파일인지 모를 때.** 다른 사람이 만든 화면이나 몇 달 동안 안 본 화면을 고칠 때입니다.
+- **작은 수정이 쌓였을 때.** 여러 요소를 골라 한 번에 요청합니다. "1번은 한 줄로 줄이고, 2번은 문구를 고쳐줘."
+- **수정 요청을 받았을 때.** 요청받은 화면을 열고, 그 요소를 클릭해 AI에게 넘깁니다.
+
+새 화면을 처음부터 만들 때는 아직 클릭할 요소가 없어 쓸 일이 적습니다.
 
 ## 먼저 코드 폴더를 설정하세요
 
