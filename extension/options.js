@@ -74,11 +74,18 @@ function renderDemo({ highlight }) {
   );
 }
 
+let statusTimer;
+
 async function save() {
+  clearTimeout(statusTimer);
   try {
     await chrome.storage.local.set(currentSettings());
     status.className = '';
     status.textContent = pick2codeText('saved');
+    clearTimeout(statusTimer);
+    statusTimer = setTimeout(() => {
+      status.textContent = '';
+    }, 2000);
   } catch (error) {
     console.error(error);
     status.className = 'error';
