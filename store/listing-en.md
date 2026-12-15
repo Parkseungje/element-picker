@@ -65,9 +65,9 @@ Before copying it masks phone numbers, email addresses, ID and card numbers, run
 
 Measured results
 
-On one real web app in production (React + Tailwind), Claude Code found the right file and line for all 21 picked elements: 12 on public pages and 9 on a logged-in form. The set included text loaded from the server, icon-only buttons, and buttons that appear with the same text on several screens.
+With this extension, we copied 33 elements drawn at random from public pages of four small web apps made by the developer of Pick2Code (Vue, React and Next.js). Claude Code found the right file and line for all 33. They included an icon with no text and elements whose markup appears on two screens.
 
-Compared with a careful written description of the same elements, it used about the same tokens. On the page with icon-only buttons and separate desktop and mobile components, it needed a third fewer searches and settled on one candidate every time.
+This was one run on small projects, so results on yours may differ.
 
 
 Not supported yet

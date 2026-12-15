@@ -4,6 +4,7 @@
   const HTML_LIMIT = 1500;
   const ANCESTOR_LEVELS = 4;
   const ANCESTOR_CLASSES = 6;
+  const HEADINGS = 'h1, h2, h3';
 
   // 위에서부터 차례로 적용한다. 긴 숫자 규칙이 먼저 오면 앞의 모양들을 못 알아본다.
   const MASKS = [
@@ -47,12 +48,28 @@
     // 웹 컴포넌트 안의 요소는 바깥 문서에서 컴포넌트가 놓인 자리를 기준으로 찾는다.
     let anchor = element;
     while (anchor.getRootNode().host) anchor = anchor.getRootNode().host;
-    const before = [...document.querySelectorAll('h1, h2, h3')].filter(
-      (heading) =>
-        heading === anchor ||
-        (heading.compareDocumentPosition(anchor) & Node.DOCUMENT_POSITION_FOLLOWING && heading.checkVisibility()),
+    if (anchor.matches(HEADINGS)) return anchor.innerText;
+
+    const headings = [...document.querySelectorAll(HEADINGS)].filter((heading) => heading.checkVisibility());
+    const isBefore = (heading) => heading.compareDocumentPosition(anchor) & Node.DOCUMENT_POSITION_FOLLOWING;
+
+    // 카드 제목보다 위에 있는 배지는 앞 카드가 아니라 자기 카드의 제목을 쓴다.
+    for (let box = anchor; box; box = box.parentElement) {
+      const inside = headings.filter((heading) => heading !== box && box.contains(heading));
+      if (inside.some(isBefore)) break;
+      if (inside.length && isRepeated(box, inside[0], headings)) return inside[0].innerText;
+    }
+    return headings.filter(isBefore).at(-1)?.innerText ?? '';
+  }
+
+  // 나란히 놓인 같은 태그가 같은 단계의 제목으로 시작하면 카드나 구역처럼 되풀이되는 묶음으로 본다.
+  function isRepeated(box, title, headings) {
+    return [...(box.parentElement?.children ?? [])].some(
+      (other) =>
+        other !== box &&
+        other.localName === box.localName &&
+        headings.find((heading) => other.contains(heading))?.localName === title.localName,
     );
-    return before.at(-1)?.innerText ?? '';
   }
 
   function ancestors(element, parentOf) {
