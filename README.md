@@ -77,6 +77,10 @@ This was one run on one project, with the text extracted by hand in the same for
 
 Found a problem? [Open an issue](https://github.com/Parkseungje/element-picker/issues).
 
+## License
+
+[MIT](LICENSE)
+
 ---
 
 # 한국어
@@ -155,3 +159,7 @@ AI는 이 단서로 레포를 검색합니다. 소스맵이나 React 개발 모�
 - 다른 AI 도구와 Vue, Svelte, CSS Modules 같은 환경에서는 아직 재지 않았습니다.
 
 문제를 발견하면 [이슈를 남겨 주세요](https://github.com/Parkseungje/element-picker/issues).
+
+## 라이선스
+
+[MIT](LICENSE)
