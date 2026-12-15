@@ -22,6 +22,8 @@
   "shortcutHelp": "Attiva e disattiva la selezione nella scheda corrente.",
   "shortcutNone": "Non impostata",
   "shortcutChange": "Cambia scorciatoia",
+  "feedbackLink": "Invia un commento",
+  "feedbackHelp": "Si apre GitHub, dove serve un account. I messaggi sono pubblici, quindi non inserire dati personali.",
   "demoTitle": "Cosa riceve la tua IA",
   "demoHelp": "Una pagina di esempio con due elementi selezionati. Il testo cambia con le impostazioni.",
   "demoHeading": "Dati di consegna",

@@ -22,6 +22,8 @@
   "shortcutHelp": "在目前分頁中開啟或關閉選取模式。",
   "shortcutNone": "未設定",
   "shortcutChange": "變更快速鍵",
+  "feedbackLink": "傳送意見",
+  "feedbackHelp": "會開啟 GitHub，需要帳號。內容會公開，請勿填寫個人資料。",
   "demoTitle": "AI 收到的內容",
   "demoHelp": "範例頁面中選取了兩個元素。變更設定後，文字會隨之改變。",
   "demoHeading": "配送資訊",

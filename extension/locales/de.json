@@ -22,6 +22,8 @@
   "shortcutHelp": "Schaltet die Auswahl im aktuellen Tab ein und aus.",
   "shortcutNone": "Nicht festgelegt",
   "shortcutChange": "Tastenkürzel ändern",
+  "feedbackLink": "Feedback senden",
+  "feedbackHelp": "Öffnet GitHub, dort brauchst du ein Konto. Beiträge sind öffentlich, also gib keine persönlichen Daten an.",
   "demoTitle": "Was deine KI erhält",
   "demoHelp": "Eine Beispielseite mit zwei ausgewählten Elementen. Der Text ändert sich mit deinen Einstellungen.",
   "demoHeading": "Lieferdaten",

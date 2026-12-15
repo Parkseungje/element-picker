@@ -22,6 +22,8 @@
   "shortcutHelp": "지금 탭에서 선택 모드를 켜고 끕니다.",
   "shortcutNone": "지정되지 않음",
   "shortcutChange": "단축키 바꾸기",
+  "feedbackLink": "의견 보내기",
+  "feedbackHelp": "GitHub에서 열리며 계정이 필요합니다. 글이 공개되니 개인정보는 빼고 적어 주세요.",
   "demoTitle": "AI가 받는 글",
   "demoHelp": "요소 두 개를 고른 예시입니다. 설정을 바꾸면 글도 바뀝니다.",
   "demoHeading": "배송 정보",

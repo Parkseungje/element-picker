@@ -22,6 +22,8 @@
   "shortcutHelp": "Ativa e desativa a seleção na aba atual.",
   "shortcutNone": "Não definido",
   "shortcutChange": "Alterar atalho",
+  "feedbackLink": "Enviar feedback",
+  "feedbackHelp": "Abre o GitHub, onde é preciso ter uma conta. As postagens são públicas, então não inclua dados pessoais.",
   "demoTitle": "O que a sua IA recebe",
   "demoHelp": "Uma página de exemplo com dois elementos selecionados. O texto muda conforme suas configurações.",
   "demoHeading": "Dados de entrega",

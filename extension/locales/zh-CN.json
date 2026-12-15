@@ -22,6 +22,8 @@
   "shortcutHelp": "在当前标签页中开启或关闭选择模式。",
   "shortcutNone": "未设置",
   "shortcutChange": "更改快捷键",
+  "feedbackLink": "发送反馈",
+  "feedbackHelp": "将打开 GitHub，需要账号。内容会公开，请勿填写个人信息。",
   "demoTitle": "AI 收到的内容",
   "demoHelp": "示例页面中选中了两个元素。更改设置后，文本会随之变化。",
   "demoHeading": "配送信息",

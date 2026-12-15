@@ -22,6 +22,8 @@
   "shortcutHelp": "現在のタブで選択モードをオン・オフします。",
   "shortcutNone": "未設定",
   "shortcutChange": "ショートカットを変更",
+  "feedbackLink": "フィードバックを送る",
+  "feedbackHelp": "GitHub が開きます。アカウントが必要です。投稿は公開されるため、個人情報は書かないでください。",
   "demoTitle": "AIに渡る内容",
   "demoHelp": "要素を2つ選択した例です。設定を変えると文章も変わります。",
   "demoHeading": "お届け先情報",

@@ -22,6 +22,8 @@
   "shortcutHelp": "Active ou désactive la sélection dans l’onglet actuel.",
   "shortcutNone": "Non défini",
   "shortcutChange": "Modifier le raccourci",
+  "feedbackLink": "Envoyer un commentaire",
+  "feedbackHelp": "Ouvre GitHub, où un compte est nécessaire. Les messages sont publics : n’y mettez pas de données personnelles.",
   "demoTitle": "Ce que reçoit votre IA",
   "demoHelp": "Une page d’exemple avec deux éléments sélectionnés. Le texte change selon vos paramètres.",
   "demoHeading": "Informations de livraison",
