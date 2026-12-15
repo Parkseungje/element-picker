@@ -1,6 +1,6 @@
 # 크롬 웹스토어 등록 문구 (한국어, 초안 v2)
 
-기준: `.agents/product-marketing.md` v4.
+수치의 근거는 `marketing/benchmark.md`.
 
 ## 이름
 `Pick2Code`
