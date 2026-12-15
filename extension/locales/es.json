@@ -22,6 +22,8 @@
   "shortcutHelp": "Activa y desactiva la selección en la pestaña actual.",
   "shortcutNone": "Sin asignar",
   "shortcutChange": "Cambiar atajo",
+  "feedbackLink": "Enviar comentarios",
+  "feedbackHelp": "Se abre GitHub y necesitas una cuenta. Lo que publiques es público, así que no incluyas datos personales.",
   "demoTitle": "Lo que recibe tu IA",
   "demoHelp": "Una página de ejemplo con dos elementos seleccionados. El texto cambia con tus ajustes.",
   "demoHeading": "Datos de entrega",

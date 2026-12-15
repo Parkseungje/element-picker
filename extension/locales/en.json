@@ -22,6 +22,8 @@
   "shortcutHelp": "Turns picking on and off in the current tab.",
   "shortcutNone": "Not set",
   "shortcutChange": "Change shortcut",
+  "feedbackLink": "Send feedback",
+  "feedbackHelp": "Opens GitHub, where you need an account. Posts are public, so leave out personal data.",
   "demoTitle": "What your AI receives",
   "demoHelp": "A sample page with two elements picked. The text changes with your settings.",
   "demoHeading": "Delivery details",
