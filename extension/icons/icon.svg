@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img">
+  <title>Pick2Code</title>
+  <rect width="256" height="256" rx="56" fill="#d1006c"/>
+  <path fill="#fff" fill-rule="evenodd" d="M56 50H149A57 57 0 0 1 149 164H101V206H56Z M92 71L170 99.5L135.5 114.5L120.5 149Z"/>
+</svg>
