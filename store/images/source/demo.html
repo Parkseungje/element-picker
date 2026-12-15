@@ -1,0 +1,68 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Fernhill</title>
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; color: #1d2a22; background: #fff; font: 15px/1.5 'Segoe UI', 'Malgun Gothic', sans-serif; }
+      .topbar { display: flex; align-items: center; gap: 30px; height: 58px; padding: 0 40px; background: #1f4d36; color: #e4efe8; }
+      .topbar strong { margin-right: 14px; color: #fff; font-size: 18px; }
+      .topbar a { color: inherit; text-decoration: none; }
+      .topbar a.current { color: #fff; font-weight: 600; }
+      main { padding: 28px 40px; }
+      .toolbar { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+      h1 { margin: 0 auto 0 0; font-size: 27px; line-height: 1.2; }
+      .btn { padding: 8px 16px; border: 1px solid #b9c8bf; border-radius: 6px; background: #fff; color: #1d2a22; font: 600 14px/1.4 inherit; font-family: inherit; }
+      .btn-primary { border-color: #1f6b47; background: #1f6b47; color: #fff; }
+      table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+      th { padding: 9px 12px; border-bottom: 1px solid #b9c8bf; color: #56675d; font-size: 13px; text-align: left; }
+      td { height: 62px; padding: 8px 12px; border-bottom: 1px solid #e0e8e3; }
+      th:nth-child(1) { width: 110px; } th:nth-child(2) { width: 250px; } th:nth-child(4) { width: 120px; } th:nth-child(5) { width: 130px; } th:nth-child(6) { width: 120px; }
+      .customer-name { display: inline-block; font-weight: 600; white-space: nowrap; }
+      .status { padding: 3px 9px; border-radius: 4px; background: #e3f1e8; color: #1f5c3d; font-size: 13px; }
+      .status-wait { background: #fbeecb; color: #6b4b00; }
+      .refund { padding: 2px 7px; border: 1px solid #b9c8bf; border-radius: 4px; background: #fff; color: #56675d; font: 11px/1.4 inherit; font-family: inherit; }
+    </style>
+  </head>
+  <body>
+    <script>
+      // 스크린샷용 가짜 가게다. 이름과 주문은 모두 지어낸 것이다.
+      const T = {
+        en: {
+          nav: ['Orders', 'Products', 'Customers'], title: 'Orders this week', export: 'Export', add: 'New order',
+          head: ['Order', 'Customer', 'Items', 'Total', 'Status', ''], refund: 'Refund',
+          rows: [
+            ['#2051', 'Maya Torres', 'Monstera, 2 clay pots', '$84.00', 'Shipped'],
+            ['#2050', "Willow Lane Community Garden Growers' Association", 'Fern, potting mix 20 L', '$312.50', 'Packing', 1],
+            ['#2049', 'Jonas Berg', 'Olive tree', '$140.00', 'Shipped'],
+            ['#2048', 'Priya Nair', 'Snake plant, watering can', '$61.20', 'Shipped'],
+            ['#2047', 'Sam Okafor', 'Rubber plant', '$45.00', 'Packing', 1],
+          ],
+        },
+        ko: {
+          nav: ['주문', '상품', '고객'], title: '이번 주 주문', export: '내보내기', add: '주문 추가',
+          head: ['주문', '고객', '상품', '금액', '상태', ''], refund: '환불',
+          rows: [
+            ['#2051', '김하늘', '몬스테라, 토분 2개', '84,000원', '배송 중'],
+            ['#2050', '버드나무길 공동 텃밭 가꾸기 주민 모임 북쪽 구역', '고사리, 분갈이 흙 20L', '312,500원', '포장 중', 1],
+            ['#2049', '이준호', '올리브나무', '140,000원', '배송 중'],
+            ['#2048', '박서연', '산세베리아, 물뿌리개', '61,200원', '배송 중'],
+            ['#2047', '최민재', '고무나무', '45,000원', '포장 중', 1],
+          ],
+        },
+      };
+      const lang = new URLSearchParams(location.search).get('lang') ?? 'en';
+      const t = T[lang];
+      document.documentElement.lang = lang;
+      history.replaceState(null, '', location.pathname);
+      document.body.insertAdjacentHTML('beforeend', `
+        <header class="topbar"><strong>Fernhill</strong>${t.nav.map((n, i) => `<a href="#"${i ? '' : ' class="current"'}>${n}</a>`).join('')}</header>
+        <main class="orders">
+          <div class="toolbar"><h1>${t.title}</h1><button class="btn">${t.export}</button><button class="btn btn-primary">${t.add}</button></div>
+          <table class="order-table"><thead><tr>${t.head.map((h) => `<th>${h}</th>`).join('')}</tr></thead>
+          <tbody>${t.rows.map(([id, name, items, total, status, wait]) => `<tr class="order-row"><td>${id}</td><td class="order-customer"><span class="customer-name">${name}</span></td><td>${items}</td><td>${total}</td><td><span class="status${wait ? ' status-wait' : ''}">${status}</span></td><td><button class="refund">${t.refund}</button></td></tr>`).join('')}</tbody></table>
+        </main>`);
+    </script>
+  </body>
+</html>
