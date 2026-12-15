@@ -54,7 +54,7 @@ v1 범위는 기획서 그대로 둔다: 클릭·Shift+클릭 선택, ↑ 넓히
 - 지인 알파 사용자에게 출시일에 후기 한 줄 부탁(직접 써준 말만 인용)
 
 ## SEO·AI 검색
-- 랜딩 페이지 제목·설명에 사람들이 찾는 말을 그대로 쓴다 (`seo-copy.md` 참고)
+- 랜딩 페이지 제목·설명에 사람들이 찾는 말을 그대로 쓴다 (`copy.md` 참고)
 - 비교 페이지: "vs React Grab", "vs MCP Pointer" — 운영 빌드에서 쓰는지, 서버가 필요한지, 여러 개 고르는지를 표로. 경쟁 도구는 사실만 적는다
 - FAQ 페이지: "Does it send my page data anywhere?", "Does it work without source maps?" — AI 답변에 그대로 인용되기 쉬운 문답 형식
 - `llms.txt` 와 구조화 데이터(SoftwareApplication) — `schema`·`ai-seo` 스킬로 출시 직전에 점검

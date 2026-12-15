@@ -13,13 +13,15 @@
 - `marketing/launch-plan.md`: 영·한 출시 방안 초안
 - `marketing/benchmark.md`: 복사본 vs 말로 설명 실측(21개 요소). 결론: 토큰은 차이 없음(+2%), 어려운 요소(아이콘 버튼·서버 글자·데스크톱/모바일 중복)에서 검색 33% 적고 23% 빠르고 확정 못한 것 0. 사람이 직접 찾는 시간은 안 쟀다.
 
-## 남은 것 (원래 요청: 토큰·시간 효율 수치화, 한·영 홍보 문구, 글로벌 홍보 방안, 만든 문서에 반영됐는지 재확인)
-1. 한·영 홍보 문구 `marketing/copy.md`
-   - 마케팅(헤드라인·태그라인), SEO(제목·메타 설명·검색어), 개발자용(README 첫 화면, Show HN 제목·첫 댓글, Reddit·X 글)
-   - 근거는 `benchmark.md` 만. "토큰 절감" 주장 금지. 쓸 수 있는 것: 운영 화면에서 클릭 → 소스 위치, 어려운 요소에서 검색 1/3 적음, 설명을 안 써도 됨, 서버 없음, 개인정보 가림
-   - `copywriting` 스킬의 AI 말투 금지 규칙 적용
-2. `launch-plan.md` 다듬기: SEO 부분이 가리키는 `seo-copy.md` 를 `copy.md` 로 맞추기, 실측을 쓰는 비교 영상 계획 보강
-3. `.agents/product-marketing.md` v2: Proof Points 에 실측 추가, Learnings 에 "토큰 절감은 근거 없음" 한 줄, Objections 에 "말로 설명하면 되지 않나" 추가, Changelog
-4. `store/listing-ko.md`: 실측 문장 반영 + 영어판 `store/listing-en.md`
-5. 전체 재확인: 위 내용이 각 문서에 들어갔는지, 회사 관련 단어 0건인지 grep
-6. 아직 정하지 않은 것: 이름, 오픈소스 여부(지금 저장소는 공개), 단축키, 예제 앱 주제
+## 12-15 저녁에 추가로 끝낸 것
+- `marketing/copy.md`: 한·영 홍보 문구(태그라인, 랜딩, README, Show HN, Reddit, X, 국내 커뮤니티, SEO 제목·메타·검색어·FAQ). 쓸 수 있는 주장·못 쓰는 주장 표 포함
+- `.agents/product-marketing.md` v2: 실측을 Proof Points·Objections·Learnings 에 반영
+- `store/listing-ko.md` 실측 문단 추가, `store/listing-en.md` 영어판 새로 작성
+- `marketing/launch-plan.md` 링크 정리
+- 재확인: 회사 단어 0건, "토큰 절약" 주장은 금지 표·FAQ 에만
+
+## 남은 것
+- 이름, 오픈소스 여부(지금 저장소는 공개), 단축키, 예제 앱 주제 정하기
+- 이름이 정해지면 `[Name]`·`[이름]` 바꾸기
+- 익스텐션 v1 개발, 완성 뒤 실측 다시 재기
+- 사람이 직접 찾는 시간 재기(5~10명)
