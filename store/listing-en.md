@@ -1,27 +1,38 @@
-# Chrome Web Store listing (English, draft v2)
+# Chrome Web Store listing (English, draft v3)
 
 Numbers come from `marketing/benchmark.md`.
 
 ## Summary (≤132 chars)
 
 ```
-Click what to change on your live site and paste it into your AI coding agent. For developers who stopped running localhost.
+For maintaining live web apps. Click what to fix on the real page and paste it into your AI coding agent to find the code.
 ```
 
 Alternatives:
+- D: `Click what to change on your live site and paste it into your AI coding agent. For developers who stopped running localhost.` (0.1.0)
 - B: `Your AI runs localhost. You click what should change on production, with real data on screen, and paste it.`
 - C: `Point at UI instead of describing it. Copies numbered elements with URL and HTML for your AI coding agent.`
 
 ## Description (plain text, paste as is)
 
 ```
-For developers whose AI agent runs the dev server.
+For maintaining web apps that are already live.
 
-Your coding agent creates the branch, starts the server with mock data and checks its own work. The screen you look at is production, with real data in it. Pick2Code lets you click what should change there and hand it to your AI.
+A long customer name breaks a table. A label is wrong. A button is too small to tap. When you run a live service, you notice these on production, where the real data is. Pick2Code lets you click the problem right there and hand it to your AI coding tool.
 
 It copies the page URL and the HTML of each element with a number. Paste that into your AI coding tool, and the AI uses those clues to find the file that renders each element in your repo.
 
 Describing "the button on the right of the second card" often gets the wrong element edited. Starting a local server and navigating back to the same screen just to point at one button is slow. Pick2Code turns that into a few clicks.
+
+
+When it helps most
+
+• A problem shows up only with real data, and you don't want to recreate the same state locally.
+• You don't know which file renders the screen, because someone else built it or you haven't touched it for months.
+• Small fixes pile up, and you want to send several in one request.
+• Someone asks for a change on a live page, and you need to show your AI which element they mean.
+
+It also suits developers whose AI agent runs the branch, dev server and mock data. You stay on the live page and don't start a server yourself. It helps less when you build a new screen from scratch, because there is nothing to click yet.
 
 
 How to use
