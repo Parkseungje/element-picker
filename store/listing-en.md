@@ -1,6 +1,6 @@
 # Chrome Web Store listing (English, draft v2)
 
-Based on `.agents/product-marketing.md` v4 and `marketing/benchmark.md`.
+Numbers come from `marketing/benchmark.md`.
 
 ## Summary (≤132 chars)
 
