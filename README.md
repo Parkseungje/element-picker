@@ -81,15 +81,17 @@ Read the full [privacy policy](PRIVACY.md).
 
 ## Does the AI find the right file?
 
-On one production web app (React + Tailwind), Claude Code found the right file and line for all 21 elements we tried. A careful written description also reached 21 of 21 and used about the same number of tokens. The copied text helped on the harder page, with icon-only buttons and separate desktop and mobile components: a third fewer searches, and no element left with two candidates.
+With the finished extension, we copied 33 elements drawn at random from public pages of four small web apps made by the developer of Pick2Code. Claude Code found the right file and line for all 33. One app uses Vue with Tailwind, one React with plain CSS, and two Next.js with Tailwind.
 
-This was one run on one project, with the text extracted by hand in the same format before the extension was built. See the [full benchmark](marketing/benchmark.md).
+We also compared the copied text with a careful written description on a larger production web app (React + Tailwind). Both found all 21 elements and used about the same number of tokens. The copied text helped on the harder page, with icon-only buttons and separate desktop and mobile components: a third fewer searches, and no element left with two candidates. That text was extracted by hand in the same format before the extension was built.
+
+Each test was run once, so your project may differ. See the [full benchmark](marketing/benchmark.md).
 
 ## Limits
 
 - Elements inside iframes cannot be picked.
 - Chrome blocks extensions on some pages, such as `chrome://` pages and the Chrome Web Store.
-- Other AI tools and stacks such as Vue, Svelte and CSS Modules have not been measured yet.
+- Other AI tools, and projects with Svelte, CSS Modules or translation keys, have not been measured yet.
 
 Found a problem? [Open an issue](https://github.com/Parkseungje/element-picker/issues).
 
@@ -176,14 +178,16 @@ AI는 이 단서로 레포를 검색합니다. 소스맵이나 React 개발 모�
 
 ## AI가 파일을 잘 찾나요?
 
-실제 운영 중인 웹 서비스 하나(React + Tailwind)에서 Claude Code가 요소 21개의 파일과 줄을 모두 찾았습니다. 말로 꼼꼼히 설명했을 때도 21개를 모두 찾았고 토큰도 거의 같았습니다. 차이는 아이콘만 있는 버튼과 데스크톱·모바일용이 따로 있는 부품이 섞인 어려운 화면에서 났습니다. 검색이 3분의 1 적었고, 후보가 둘로 남은 요소가 없었습니다.
+완성된 확장으로 작은 웹 서비스 4개의 공개 화면에서 무작위로 뽑은 요소 33개를 복사했고, Claude Code가 33개 모두 맞는 파일과 줄을 찾았습니다. 4개 모두 Pick2Code 개발자가 만든 것으로, Vue + Tailwind 하나, React + 일반 CSS 하나, Next.js + Tailwind 둘입니다.
 
-프로젝트 하나에서 한 번 잰 결과이고, 확장을 만들기 전에 같은 형식을 손으로 뽑아 쟀습니다. [실측 전체 보기](marketing/benchmark.md)
+더 큰 운영 중인 웹 서비스 하나(React + Tailwind)에서는 말로 꼼꼼히 설명했을 때와 비교했습니다. 둘 다 요소 21개를 모두 찾았고 토큰도 거의 같았습니다. 차이는 아이콘만 있는 버튼과 데스크톱·모바일용이 따로 있는 부품이 섞인 어려운 화면에서 났습니다. 검색이 3분의 1 적었고, 후보가 둘로 남은 요소가 없었습니다. 이 비교는 확장을 만들기 전에 같은 형식을 손으로 뽑아 쟀습니다.
+
+모두 한 번씩만 잰 결과라 프로젝트에 따라 다를 수 있습니다. [실측 전체 보기](marketing/benchmark.md)
 
 ## 한계
 
 - iframe 안의 요소는 고를 수 없습니다.
 - `chrome://` 페이지나 크롬 웹스토어처럼 크롬이 확장을 막는 화면에서는 동작하지 않습니다.
-- 다른 AI 도구와 Vue, Svelte, CSS Modules 같은 환경에서는 아직 재지 않았습니다.
+- 다른 AI 도구와 Svelte, CSS Modules, 번역 키를 쓰는 프로젝트에서는 아직 재지 않았습니다.
 
 문제를 발견하면 [이슈를 남겨 주세요](https://github.com/Parkseungje/element-picker/issues).
