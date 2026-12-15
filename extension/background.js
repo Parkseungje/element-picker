@@ -1,5 +1,12 @@
 importScripts('settings.js');
 
+// 확장을 삭제하면 크롬이 이 설문을 새 탭으로 연다. 주소에 사용자 정보를 붙이지 않는다.
+chrome.runtime.onInstalled.addListener(() => {
+  chrome.runtime.setUninstallURL(
+    'https://docs.google.com/forms/d/e/1FAIpQLSdsZvPQvvLVHLjEO_Ps9RpgNqHYClljxkNhJvNS0vws6V2LrQ/viewform?hl=en',
+  );
+});
+
 // 아이콘 클릭과 단축키(_execute_action)가 모두 여기로 온다.
 // 이때 activeTab 권한이 생겨 지금 탭에만 스크립트를 넣을 수 있다.
 chrome.action.onClicked.addListener(async (tab) => {

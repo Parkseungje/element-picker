@@ -56,7 +56,7 @@ The copy is plain markdown, so you can paste it into Claude Code, Codex, Cursor 
 
 Privacy
 
-Everything stays on your device. It reads the current tab and writes to your clipboard. Nothing is sent to a server.
+Everything stays on your device. It reads the current tab and writes to your clipboard. Nothing you pick is sent to a server. If you remove the extension, an optional two-question survey opens.
 
 Four permissions: activeTab, scripting, storage, clipboardWrite. It runs only in the tab where you pressed the shortcut or icon, so Chrome shows no "read data on all websites" warning at install.
 
