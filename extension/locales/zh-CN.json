@@ -46,5 +46,11 @@
   "copyHeading": "标题",
   "copyAncestors": "上级元素",
   "copyNone": "无",
-  "copyInputValue": "[输入值]"
+  "copyInputValue": "[输入值]",
+  "repoPathRequired": "必填。填写后才能使用 Pick2Code。",
+  "noticeRepoTitle": "请先设置代码文件夹",
+  "noticeRepoBody": "请在设置中填写仓库根路径。AI 会用它查找代码。",
+  "noticeOpenSettings": "打开设置",
+  "noticeBlockedTitle": "Pick2Code 无法在此页面使用",
+  "noticeBlockedBody": "Chrome 会在部分页面阻止扩展程序，例如 Chrome 应用商店和浏览器设置。请打开普通网站后重试。"
 }

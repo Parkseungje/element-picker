@@ -25,7 +25,7 @@ It helps less when you build a new screen from scratch, because there is nothing
 
 ## Set your code folder first
 
-Do this once. Right-click the extension icon, choose **Options**, and fill in **Repo root path** with the folder that holds your code. It saves as you type.
+Do this once. Pick2Code turns on only after the path is set. Right-click the extension icon, choose **Options**, and fill in **Repo root path** with the folder that holds your code. It saves as you type.
 
 Every copy starts with this path, so your AI knows where to look for the file and edit it. If your frontend and backend are separate repos, use the parent folder that holds both:
 
@@ -35,11 +35,11 @@ Every copy starts with this path, so your AI knows where to look for the file an
 └── fernhill-api       backend
 ```
 
-Pick2Code only copies the path as text. It does not open the folder. If you leave it empty, the copy says "current folder", and your AI searches wherever you have it open.
+Pick2Code only copies the path as text. It does not open the folder.
 
 ## How it works
 
-1. Press `Alt+Shift+E` or click the extension icon on any web page.
+1. Press `Alt+A` or click the extension icon on any web page.
 2. Click an element. `Shift`+click to add more. Each one gets a number.
 3. Press `Ctrl+C` (`Cmd+C` on Mac) to check the text, then press it again to copy.
 4. Paste it into your AI coding tool and ask, for example: `Cut #1 to one line with an ellipsis. Make #2 easier to click.`
@@ -99,7 +99,7 @@ Each test was run once, so your project may differ. See the [full benchmark](mar
 ## Limits
 
 - Elements inside iframes cannot be picked.
-- Chrome blocks extensions on some pages, such as `chrome://` pages and the Chrome Web Store.
+- Chrome blocks extensions on some pages, such as `chrome://` pages and the Chrome Web Store. Pick2Code shows a notice there.
 - Other AI tools, and projects with Svelte, CSS Modules or translation keys, have not been measured yet.
 
 Found a problem? [Open an issue](https://github.com/Parkseungje/element-picker/issues).
@@ -129,7 +129,7 @@ Pick2Code는 이미 운영 중인 웹 서비스를 유지보수할 때 쓰는 �
 
 ## 먼저 코드 폴더를 설정하세요
 
-처음 한 번만 하면 됩니다. 확장 아이콘을 오른쪽 클릭해 **옵션**을 열고, **레포 루트 경로**에 코드가 있는 폴더를 적습니다. 적는 대로 저장됩니다.
+처음 한 번만 하면 됩니다. 경로를 적어야 Pick2Code가 켜집니다. 확장 아이콘을 오른쪽 클릭해 **옵션**을 열고, **레포 루트 경로**에 코드가 있는 폴더를 적습니다. 적는 대로 저장됩니다.
 
 이 경로가 복사되는 글의 첫머리에 들어가서, AI가 어디서 파일을 찾아 고쳐야 하는지 알게 됩니다. 프론트엔드와 백엔드 레포가 따로 있으면 둘이 함께 든 상위 폴더를 적으세요.
 
@@ -139,11 +139,11 @@ Pick2Code는 이미 운영 중인 웹 서비스를 유지보수할 때 쓰는 �
 └── fernhill-api       백엔드
 ```
 
-Pick2Code는 경로를 글로 복사할 뿐 폴더를 열어 보지 않습니다. 비워 두면 "현재 폴더"라고 적히고, AI는 지금 열려 있는 폴더에서 찾습니다.
+Pick2Code는 경로를 글로 복사할 뿐 폴더를 열어 보지 않습니다.
 
 ## 쓰는 법
 
-1. 웹 화면에서 `Alt+Shift+E`를 누르거나 확장 아이콘을 클릭합니다.
+1. 웹 화면에서 `Alt+A`를 누르거나 확장 아이콘을 클릭합니다.
 2. 요소를 클릭합니다. 더 고르려면 `Shift`+클릭합니다. 고른 순서대로 번호가 붙습니다.
 3. `Ctrl+C`(맥은 `Cmd+C`)로 복사할 글을 확인하고, 한 번 더 눌러 복사합니다.
 4. AI 코딩 도구에 붙여넣고 요청합니다. "1번은 한 줄로 줄이고 넘치면 말줄임표로, 2번은 누르기 쉽게 키워줘."
@@ -203,7 +203,7 @@ AI는 이 단서로 레포를 검색합니다. 소스맵이나 React 개발 모�
 ## 한계
 
 - iframe 안의 요소는 고를 수 없습니다.
-- `chrome://` 페이지나 크롬 웹스토어처럼 크롬이 확장을 막는 화면에서는 동작하지 않습니다.
+- `chrome://` 페이지나 크롬 웹스토어처럼 크롬이 확장을 막는 화면에서는 동작하지 않고 안내가 뜹니다.
 - 다른 AI 도구와 Svelte, CSS Modules, 번역 키를 쓰는 프로젝트에서는 아직 재지 않았습니다.
 
 문제를 발견하면 [이슈를 남겨 주세요](https://github.com/Parkseungje/element-picker/issues).

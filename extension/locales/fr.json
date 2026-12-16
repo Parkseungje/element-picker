@@ -46,5 +46,11 @@
   "copyHeading": "Titre",
   "copyAncestors": "Ancêtres",
   "copyNone": "aucun",
-  "copyInputValue": "[valeur saisie]"
+  "copyInputValue": "[valeur saisie]",
+  "repoPathRequired": "Obligatoire. Pick2Code s’active une fois ce champ rempli.",
+  "noticeRepoTitle": "Indiquez d’abord le dossier de votre code",
+  "noticeRepoBody": "Saisissez le chemin racine du dépôt dans les paramètres. Votre IA s’en sert pour trouver le code.",
+  "noticeOpenSettings": "Ouvrir les paramètres",
+  "noticeBlockedTitle": "Pick2Code ne fonctionne pas sur cette page",
+  "noticeBlockedBody": "Chrome bloque les extensions sur certaines pages, comme le Chrome Web Store et les paramètres du navigateur. Ouvrez un site web ordinaire et réessayez."
 }

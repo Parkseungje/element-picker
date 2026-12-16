@@ -37,8 +37,8 @@ It also suits developers whose AI agent runs the branch, dev server and mock dat
 
 How to use
 
-1. In settings, enter the folder that holds your code. You do this once. The path goes into every copy, so your AI knows where to find the file and edit it. If frontend and backend are separate repos, enter the parent folder that holds both.
-2. Turn on pick mode with the shortcut (default Alt+Shift+E) or the toolbar icon.
+1. In settings, enter the folder that holds your code. You do this once, and Pick2Code turns on after the path is set. The path goes into every copy, so your AI knows where to find the file and edit it. If frontend and backend are separate repos, enter the parent folder that holds both.
+2. Turn on pick mode with the shortcut (default Alt+A) or the toolbar icon.
 3. Click an element. Shift+click to add more; each gets a number badge (1, 2, 3). Press ↑ to select the outer element and ↓ to go back to an inner one.
 4. Press Ctrl+C (⌘C on Mac) to preview exactly what will be copied, then press it again to copy.
 5. Paste into your AI coding tool and ask, for example: "delete #1 and make #2 larger."

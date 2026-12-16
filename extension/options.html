@@ -16,7 +16,7 @@
     </header>
 
     <main>
-      <form id="form">
+      <form id="form" novalidate>
         <h1 data-text="optionsTitle"></h1>
         <p class="intro" data-text="optionsIntro"></p>
 
@@ -28,7 +28,8 @@
 
         <div class="field">
           <label for="repoPath" data-text="repoPathLabel"></label>
-          <input id="repoPath" type="text" placeholder="~/projects" spellcheck="false" autocomplete="off" aria-describedby="repoPathHelp">
+          <input id="repoPath" type="text" placeholder="~/projects" spellcheck="false" autocomplete="off" required aria-describedby="repoPathRequired repoPathHelp">
+          <p id="repoPathRequired" class="help required" data-text="repoPathRequired"></p>
           <p id="repoPathHelp" class="help" data-text="repoPathHelp"></p>
         </div>
 

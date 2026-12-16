@@ -46,5 +46,11 @@
   "copyHeading": "Überschrift",
   "copyAncestors": "Übergeordnet",
   "copyNone": "keine",
-  "copyInputValue": "[Eingabewert]"
+  "copyInputValue": "[Eingabewert]",
+  "repoPathRequired": "Erforderlich. Pick2Code lässt sich erst danach einschalten.",
+  "noticeRepoTitle": "Lege zuerst deinen Code-Ordner fest",
+  "noticeRepoBody": "Gib in den Einstellungen den Pfad zu deinem Repo an. Deine KI findet damit den Code.",
+  "noticeOpenSettings": "Einstellungen öffnen",
+  "noticeBlockedTitle": "Pick2Code funktioniert auf dieser Seite nicht",
+  "noticeBlockedBody": "Chrome blockiert Erweiterungen auf manchen Seiten, etwa im Chrome Web Store und in den Browsereinstellungen. Öffne eine normale Website und versuche es erneut."
 }

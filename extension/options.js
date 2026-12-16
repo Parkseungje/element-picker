@@ -45,7 +45,7 @@ async function renderShortcut() {
     shortcut.textContent = pick2codeText('shortcutNone');
     return;
   }
-  // 맥은 ⌥⇧E 처럼 + 없이 온다.
+  // 맥은 ⌥A 처럼 + 없이 온다.
   shortcut.replaceChildren(
     ...(keys.includes('+') ? keys.split('+') : [...keys]).map((key) => {
       const kbd = document.createElement('kbd');
@@ -119,6 +119,7 @@ async function start() {
   // 숨겨진 화면에서는 글자를 읽을 수 없으므로 먼저 보이게 한다.
   document.documentElement.dataset.ready = '';
   renderDemo({ highlight: false });
+  if (!settings.repoPath) repoPath.focus();
 }
 
 start();
