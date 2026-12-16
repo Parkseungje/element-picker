@@ -46,5 +46,11 @@
   "copyHeading": "Heading",
   "copyAncestors": "Ancestors",
   "copyNone": "none",
-  "copyInputValue": "[input value]"
+  "copyInputValue": "[input value]",
+  "repoPathRequired": "Required. Pick2Code turns on after you fill this in.",
+  "noticeRepoTitle": "Set your code folder first",
+  "noticeRepoBody": "Enter your repo root path in the settings. Your AI uses it to find the code.",
+  "noticeOpenSettings": "Open settings",
+  "noticeBlockedTitle": "Pick2Code can’t run on this page",
+  "noticeBlockedBody": "Chrome blocks extensions on some pages, such as the Chrome Web Store and browser settings. Open a regular website and try again."
 }

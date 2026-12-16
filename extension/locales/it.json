@@ -46,5 +46,11 @@
   "copyHeading": "Titolo",
   "copyAncestors": "Antenati",
   "copyNone": "nessuno",
-  "copyInputValue": "[valore inserito]"
+  "copyInputValue": "[valore inserito]",
+  "repoPathRequired": "Obbligatorio. Pick2Code si attiva dopo averlo compilato.",
+  "noticeRepoTitle": "Imposta prima la cartella del codice",
+  "noticeRepoBody": "Inserisci il percorso principale del repository nelle impostazioni. La tua IA lo usa per trovare il codice.",
+  "noticeOpenSettings": "Apri impostazioni",
+  "noticeBlockedTitle": "Pick2Code non funziona in questa pagina",
+  "noticeBlockedBody": "Chrome blocca le estensioni in alcune pagine, come il Chrome Web Store e le impostazioni del browser. Apri un normale sito web e riprova."
 }

@@ -46,5 +46,11 @@
   "copyHeading": "見出し",
   "copyAncestors": "親要素",
   "copyNone": "なし",
-  "copyInputValue": "[入力値]"
+  "copyInputValue": "[入力値]",
+  "repoPathRequired": "必須です。入力すると Pick2Code を使えます。",
+  "noticeRepoTitle": "先にコードのフォルダを設定してください",
+  "noticeRepoBody": "設定でリポジトリのルートパスを入力してください。AI がコードを探すときに使います。",
+  "noticeOpenSettings": "設定を開く",
+  "noticeBlockedTitle": "このページでは使えません",
+  "noticeBlockedBody": "Chrome ウェブストアやブラウザの設定など、一部のページでは Chrome が拡張機能をブロックします。通常の Web サイトを開いて、もう一度お試しください。"
 }
