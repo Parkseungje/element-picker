@@ -4,7 +4,7 @@
 
 **Your AI runs localhost. You point at production.**
 
-[Install](#install) (free). The Chrome Web Store page is offline while version 0.1.2 is in review.
+[Add to Chrome](https://chromewebstore.google.com/detail/pick2code/cedihekbpdghinhghbcfianehbhalbed) (free)
 
 English | [한국어](#한국어)
 
@@ -75,13 +75,7 @@ Your AI searches the repo with these clues. Source maps and React dev mode are n
 
 ## Install
 
-Version 0.1.2 is in review, so the Chrome Web Store page is offline for now. Until it's back, you can load Pick2Code yourself (Chrome 120 or later):
-
-1. Download or clone this repository.
-2. Open `chrome://extensions` and turn on **Developer mode**.
-3. Click **Load unpacked** and choose the `extension` folder.
-
-A copy loaded this way does not update itself. When the store version is back, remove this copy and install that one.
+Install [Pick2Code from the Chrome Web Store](https://chromewebstore.google.com/detail/pick2code/cedihekbpdghinhghbcfianehbhalbed). It's free and needs Chrome 120 or later.
 
 Next, [set your code folder](#set-your-code-folder-first). The options also have the language (11 available, English by default) and personal data masking.
 
@@ -185,13 +179,7 @@ AI는 이 단서로 레포를 검색합니다. 소스맵이나 React 개발 모�
 
 ## 설치
 
-0.1.2 버전을 심사받고 있어 지금은 크롬 웹스토어 페이지가 열리지 않습니다. 다시 열릴 때까지는 크롬 120 이상에서 직접 불러올 수 있습니다. 지금은 무료입니다.
-
-1. 이 저장소를 내려받거나 클론합니다.
-2. `chrome://extensions`를 열고 **개발자 모드**를 켭니다.
-3. **압축해제된 확장 프로그램을 로드합니다**를 누르고 `extension` 폴더를 고릅니다.
-
-이렇게 설치하면 자동으로 업데이트되지 않습니다. 스토어 페이지가 다시 열리면 이 확장을 지우고 스토어에서 설치하세요.
+[크롬 웹스토어에서 Pick2Code를 설치하세요](https://chromewebstore.google.com/detail/pick2code/cedihekbpdghinhghbcfianehbhalbed?hl=ko). 지금은 무료이고 크롬 120 이상에서 동작합니다.
 
 이어서 [코드 폴더를 설정하세요](#먼저-코드-폴더를-설정하세요). 옵션에서 언어(11개, 기본은 영어)와 개인정보 가리기도 정할 수 있습니다.
 
