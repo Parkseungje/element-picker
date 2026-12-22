@@ -25,7 +25,7 @@ If the page shows personal data inside an element you pick, that data can be par
 
 ## What it stores
 
-Three settings, kept in your browser's local extension storage: language, repo path, and whether masking is on. They are removed when you uninstall Pick2Code.
+Three settings, kept in your browser's local extension storage: language, the site addresses and repo paths you pair, and whether masking is on. They are removed when you uninstall Pick2Code.
 
 ## What it shares
 
@@ -90,7 +90,7 @@ Pick2Code는 사용자가 그 탭에서 아이콘을 누르거나 단축키를 �
 
 ## 저장하는 정보
 
-언어, 레포 경로, 가리기 사용 여부 세 가지 설정을 브라우저의 확장 저장 공간에 둡니다. Pick2Code를 삭제하면 함께 지워집니다.
+언어, 짝지어 적은 사이트 주소와 레포 경로, 가리기 사용 여부 세 가지 설정을 브라우저의 확장 저장 공간에 둡니다. Pick2Code를 삭제하면 함께 지워집니다.
 
 ## 제공하는 정보
 

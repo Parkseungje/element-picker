@@ -25,9 +25,11 @@ It helps less when you build a new screen from scratch, because there is nothing
 
 ## Set your code folder first
 
-Do this once. Pick2Code turns on only after the path is set. Right-click the extension icon, choose **Options**, and fill in **Repo root path** with the folder that holds your code. It saves as you type.
+Do this once per site. Right-click the extension icon, choose **Options**, and under **Repos by site** enter the site address and the folder that holds its code. It saves as you type. Pick2Code turns on once one site is set, and you can list up to 5.
 
-Every copy starts with this path, so your AI knows where to look for the file and edit it. If your frontend and backend are separate repos, use the parent folder that holds both:
+When the page address starts with a site address, the copy starts with that repo path, so your AI knows where to look for the file and edit it. Subdomains count: `example.com` also covers `shop.example.com`. If two sites match, the longer one wins. On a site you have not listed, picking still works: the preview tells you in bold that no repo is set for that site, and the copy has no repo line.
+
+If your frontend and backend are separate repos, use the parent folder that holds both:
 
 ```text
 ~/code/fernhill        ← set this one
@@ -129,9 +131,11 @@ Pick2Code는 이미 운영 중인 웹 서비스를 유지보수할 때 쓰는 �
 
 ## 먼저 코드 폴더를 설정하세요
 
-처음 한 번만 하면 됩니다. 경로를 적어야 Pick2Code가 켜집니다. 확장 아이콘을 오른쪽 클릭해 **옵션**을 열고, **레포 루트 경로**에 코드가 있는 폴더를 적습니다. 적는 대로 저장됩니다.
+사이트마다 한 번만 하면 됩니다. 확장 아이콘을 오른쪽 클릭해 **옵션**을 열고, **사이트별 레포**에 사이트 주소와 그 코드가 있는 폴더를 적습니다. 적는 대로 저장됩니다. 하나 이상 적어야 Pick2Code가 켜지고, 5개까지 넣을 수 있습니다.
 
-이 경로가 복사되는 글의 첫머리에 들어가서, AI가 어디서 파일을 찾아 고쳐야 하는지 알게 됩니다. 프론트엔드와 백엔드 레포가 따로 있으면 둘이 함께 든 상위 폴더를 적으세요.
+페이지 주소가 사이트 주소로 시작하면 그 레포 경로가 복사되는 글의 첫머리에 들어가서, AI가 어디서 파일을 찾아 고쳐야 하는지 알게 됩니다. 하위 도메인도 포함합니다. `example.com`을 적으면 `shop.example.com`에도 맞습니다. 두 개가 맞으면 더 길게 적은 쪽을 씁니다. 적어 두지 않은 사이트에서도 고르고 복사할 수 있습니다. 이때는 미리보기가 그 사이트에 설정된 레포가 없다고 굵은 글씨로 알리고, 복사되는 글에 레포 줄이 빠집니다.
+
+프론트엔드와 백엔드 레포가 따로 있으면 둘이 함께 든 상위 폴더를 적으세요.
 
 ```text
 ~/code/fernhill        ← 이 폴더를 적습니다
