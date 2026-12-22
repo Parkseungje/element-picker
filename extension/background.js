@@ -26,8 +26,10 @@ async function showNotice(tab, kind) {
 // 아이콘 클릭과 단축키(_execute_action)가 모두 여기로 온다.
 // 이때 activeTab 권한이 생겨 지금 탭에만 스크립트를 넣을 수 있다.
 chrome.action.onClicked.addListener(async (tab) => {
-  const { language, repoPath } = await pick2codeLoadSettings();
-  if (!repoPath) {
+  const settings = await pick2codeLoadSettings();
+  const { language } = settings;
+  // 사이트별 레포를 하나도 적지 않았으면 켜지 않는다. 적어 둔 사이트가 아니어도 켜지고, 그때는 미리보기가 알린다.
+  if (!settings.siteRepos.some(pick2codeUsableSiteRepo)) {
     if (!(await showNotice(tab, 'repo'))) await chrome.runtime.openOptionsPage();
     return;
   }

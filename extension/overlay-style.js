@@ -203,6 +203,20 @@ globalThis.pick2codeOverlayStyle = `
     line-height: 1.3;
     letter-spacing: -0.01em;
   }
+  .preview-warning {
+    margin-top: 12px;
+    padding: 12px 14px;
+    border: 2px solid var(--danger);
+    border-radius: 10px;
+    color: var(--danger);
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+  .preview-warning + .preview-note {
+    margin-top: 10px;
+  }
   .preview-note {
     margin-top: 4px;
     color: var(--muted);

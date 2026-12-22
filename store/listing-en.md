@@ -37,7 +37,7 @@ It also suits developers whose AI agent runs the branch, dev server and mock dat
 
 How to use
 
-1. In settings, enter the folder that holds your code. You do this once, and Pick2Code turns on after the path is set. The path goes into every copy, so your AI knows where to find the file and edit it. If frontend and backend are separate repos, enter the parent folder that holds both.
+1. In settings, enter your site address and the folder that holds its code. You do this once per site, up to 5 sites, and Pick2Code turns on once one site is set. The path goes into every copy made on that site, so your AI knows where to find the file and edit it. If frontend and backend are separate repos, enter the parent folder that holds both.
 2. Turn on pick mode with the shortcut (default Alt+A) or the toolbar icon.
 3. Click an element. Shift+click to add more; each gets a number badge (1, 2, 3). Press ↑ to select the outer element and ↓ to go back to an inner one.
 4. Press Ctrl+C (⌘C on Mac) to preview exactly what will be copied, then press it again to copy.
@@ -100,7 +100,7 @@ Copies the URL and HTML of page elements the user selects, so an AI coding tool 
 |---|---|
 | activeTab | Show the picker only in the tab where the user pressed the shortcut or icon |
 | scripting | Inject the picker script into that tab |
-| storage | Save the language, repo path and masking settings |
+| storage | Save the language, the site addresses and repo paths you pair, and the masking setting |
 | clipboardWrite | Copy the selected element info to the clipboard |
 
 **Remote code:** No

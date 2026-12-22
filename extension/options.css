@@ -138,14 +138,10 @@ label,
   font-size: 13.5px;
 }
 
-/* 경로를 적으면 사라진다. */
+/* 켤 수 있는 경로가 하나라도 있으면 options.js 가 숨긴다. */
 .required {
   color: var(--danger);
   font-weight: 600;
-}
-
-#repoPath:not(:placeholder-shown) + .required {
-  display: none;
 }
 
 /* 한국어는 낱말 가운데에서 줄을 바꾸지 않는다. */
@@ -181,6 +177,35 @@ input::placeholder {
 :focus-visible {
   outline: 2px solid var(--mark);
   outline-offset: 2px;
+}
+
+fieldset {
+  min-width: 0;
+  margin-inline: 0;
+  padding: 0;
+  border: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+/* 사이트 주소, 레포 경로, 지우기 버튼 한 줄 */
+.site {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 5fr) 44px;
+  gap: 8px;
+}
+
+.site .remove {
+  height: 44px;
+  margin-top: 8px;
+  padding: 0;
+  font-size: 20px;
+}
+
+#addSite {
+  margin-top: 12px;
 }
 
 .split {
@@ -265,7 +290,7 @@ kbd {
   text-align: center;
 }
 
-#changeShortcut {
+.plain {
   min-height: 36px;
   padding: 0 14px;
   border: 1px solid var(--field-line);
@@ -276,7 +301,7 @@ kbd {
   cursor: pointer;
 }
 
-#changeShortcut:hover {
+.plain:hover {
   background: var(--sunken);
 }
 

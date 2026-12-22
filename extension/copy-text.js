@@ -111,13 +111,16 @@
     return copy.outerHTML;
   }
 
-  globalThis.pick2codeBuildText = (elements, { repoPath, maskPersonalData: mask }, { url, width, parentOf }) => {
+  globalThis.pick2codeBuildText = (elements, settings, { url, width, parentOf }) => {
     const t = globalThis.pick2codeText;
+    const mask = settings.maskPersonalData;
+    const repoPath = pick2codeRepoFor(settings, url);
     const none = t('copyNone');
 
     const header = [
       t('copyIntro'),
-      `${t('copyRepo')}: ${repoPath || t('copyRepoUnset')} (${t('copyRepoNote')})`,
+      // 이 사이트에 맞는 레포가 없으면 줄을 뺀다. 틀린 레포를 적는 것보다 낫다.
+      ...(repoPath ? [`${t('copyRepo')}: ${repoPath} (${t('copyRepoNote')})`] : []),
       `${t('copyPage')}: ${mask ? maskText(url) : url}`,
       `${t('copyWidth')}: ${width}px`,
     ];

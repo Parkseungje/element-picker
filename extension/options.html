@@ -26,12 +26,21 @@
           <p id="languageHelp" class="help" data-text="languageHelp"></p>
         </div>
 
-        <div class="field">
-          <label for="repoPath" data-text="repoPathLabel"></label>
-          <input id="repoPath" type="text" placeholder="~/projects" spellcheck="false" autocomplete="off" required aria-describedby="repoPathRequired repoPathHelp">
-          <p id="repoPathRequired" class="help required" data-text="repoPathRequired"></p>
+        <fieldset class="field">
+          <legend class="label" data-text="siteReposLabel"></legend>
+          <p id="siteReposRequired" class="help required" data-text="siteReposRequired"></p>
+          <p id="siteReposHelp" class="help" data-text="siteReposHelp"></p>
           <p id="repoPathHelp" class="help" data-text="repoPathHelp"></p>
-        </div>
+          <div id="siteRepos"></div>
+          <button id="addSite" type="button" class="plain" data-text="siteAdd"></button>
+          <template id="siteRow">
+            <div class="site">
+              <input class="siteAddress" type="text" placeholder="shop.example.com" spellcheck="false" autocomplete="off" aria-describedby="siteReposRequired siteReposHelp">
+              <input class="siteRepo" type="text" placeholder="~/projects/shop" spellcheck="false" autocomplete="off" aria-describedby="repoPathHelp">
+              <button type="button" class="plain remove">×</button>
+            </div>
+          </template>
+        </fieldset>
 
         <div class="field split">
           <div>
@@ -45,7 +54,7 @@
           <div class="label" data-text="shortcutLabel"></div>
           <div class="shortcut">
             <span id="shortcut"></span>
-            <button id="changeShortcut" type="button" data-text="shortcutChange"></button>
+            <button id="changeShortcut" type="button" class="plain" data-text="shortcutChange"></button>
           </div>
           <p class="help" data-text="shortcutHelp"></p>
         </div>

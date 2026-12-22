@@ -92,6 +92,7 @@
   previewTitle.textContent = t('previewTitle');
   previewTitle.id = 'title';
   preview.setAttribute('aria-labelledby', 'title');
+  const previewWarning = createDiv('preview-warning');
   const previewNote = createDiv('preview-note');
   const previewText = document.createElement('textarea');
   previewText.className = 'preview-text';
@@ -103,7 +104,7 @@
   previewCopy.append(createKey(copyKey));
   const previewActions = createDiv('preview-actions');
   previewActions.append(previewError, createButton('', 'previewBack', 'back'), previewCopy);
-  previewForm.append(previewTitle, previewNote, previewText, previewActions);
+  previewForm.append(previewTitle, previewWarning, previewNote, previewText, previewActions);
   preview.append(previewForm);
 
   shadow.append(style, marks, hoverBox, hoverTag, panel, preview);
@@ -247,6 +248,9 @@
         width: innerWidth,
         parentOf,
       });
+      // 적어 둔 사이트가 아니면 복사본에 레포 줄이 없다는 것을 알린다.
+      previewWarning.hidden = Boolean(pick2codeRepoFor(settings, location.href));
+      previewWarning.textContent = t('previewNoRepo', location.host);
       previewNote.textContent = t(
         settings.maskPersonalData ? 'previewMasked' : 'previewUnmasked',
       );
